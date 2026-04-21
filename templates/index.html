@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Transcript Tool</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>YouTube Transcript Tool</h1>
+
+    <div class="input-row">
+      <input
+        type="text"
+        id="urlInput"
+        placeholder="Paste a YouTube URL..."
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <button id="fetchBtn">Get Transcript</button>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <div id="outputSection" class="hidden">
+      <div class="output-header">
+        <span id="charCount" class="char-count"></span>
+        <button id="downloadBtn">Download .txt</button>
+      </div>
+      <textarea id="transcriptOutput" readonly></textarea>
+    </div>
+
+    <div id="spinner" class="spinner hidden"></div>
+  </div>
+
+  <script src="/static/main.js"></script>
+</body>
+</html>
